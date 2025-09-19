@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin: 0;
+            height: 100vh;
+        }
+
+        #app {
+            width: 100%;
+            height: 100%;
+            background: #f8f8f8;
+        }
+
+        .animate-item:hover {
+            /* margin-bottom:5px; */
+        }
+
+        /* heading{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+        } */
+        #uppper-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 100px 0 100px;
+        }
+
+        .upper-heading-icons {
+            margin-right: 20px;
+            font-size: 25px;
+        }
+
+        .upper-heading-icons:last-child {
+            margin-right: 0px;
+        }
+
+        #logo {
+            font-size: 65px;
+        }
+
+        #search-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 25px;
+            background-color: brown;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #lower-heading {
+            background: #fff;
+            width: 410px;
+            margin: 0 auto;
+            padding: 2px 0;
+            box-shadow: 1px 1px 5px #ddd;
+        }
+
+        #lower-heading ul {
+            display: flex;
+            gap: 20px;
+        }
+
+        #lower-heading ul li {
+            list-style-type: none;
+        }
+
+        section {
+            padding: 50px 100px;
+        }
+
+        .blog-list {
+            background: white;
+            padding: 50px;
+            box-shadow: 1px 1px 5px #ddd;
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+        }
+
+        .upper-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .blog-info {
+            display: flex;
+            gap: 20px;
+        }
+
+        .blog-image {
+            width: 100px;
+            height: 120px;
+            background: orange;
+        }
+
+        .blog-title-date {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .blog-title-date h2 {
+            font-size: 40px;
+            padding: 0;
+            margin: 0;
+        }
+
+        .blog-date {
+            display: flex;
+            gap: 30px;
+        }
+
+        .lower-info,
+        .user {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .user {
+            gap: 20px;
+        }
+
+        .tags {
+            padding: 5px;
+            box-shadow: 1px 1px 5px #ddd;
+            margin-right: 10px;
+        }
+
+        .tags:last-child {
+            margin-right: 0px;
+        }
+
+        .user-image {
+            width: 50px;
+            height: 50px;
+            border-radius: 25px;
+            background-color: brown;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app">
+        <heading>
+            <div id="uppper-heading">
+                <div>
+                    <b class="fa fa-facebook upper-heading-icons animate-item" style="color:blue"></b>
+                    <b class="fa fa-twitter upper-heading-icons animate-item" style="color:black"></b>
+                    <b class="fa fa-instagram upper-heading-icons animate-item" style="color:pink"></b>
+                </div>
+                <div>
+                    <h1 id="logo" class="animate-item"><span style="color: brown">M</span>aktub</h1>
+                </div>
+                <div id="search-btn" class="animate-item"><b class="fa fa-search" style="color:white"></b></div>
+            </div>
+            <div id="lower-heading">
+                <ul>
+                    <li>Home</li>
+                    <li>Header Style</li>
+                    <li>Post Feature</li>
+                    <li>#Tags</li>
+                </ul>
+            </div>
+        </heading>
+        <section>
+            <style>
+                section {
+                    display: flex;
+                    gap: 80px;
+                }
+
+                #lists {
+                    width: 65%;
+                }
+
+                #sidebar {
+                    width: 25%;
+                }
+
+                #sidebar h2::after {
+                    content: "";
+                    display: block;
+                    width: 100px;
+                    height: 3px;
+                    background: orange;
+                }
+
+                #blog-datesymbol {}
+
+                #sidebar-post {
+                    display: flex;
+                    flex-direction: row;
+                    gap: 10px;
+                    align-items: center;
+                    margin: 0 0 20px 0;
+                }
+
+                #sidebar-image {
+                    width: 50px;
+                    height: 60px;
+                    background: orange;
+                }
+
+                .sidebar-info {
+                    padding: 0 0 10px 0;
+                }
+            </style>
+            <div id="lists">
+                <div class="blog-list">
+                    <div class="upper-info">
+                        <div class="blog-info">
+                            <div class="blog-image"></div>
+                            <div class="blog-title-date">
+                                <h2>Far far away, behind the word mountains</h2>
+                                <div class="blog-date">
+                                    <span>August 15, 2019</span>
+                                    <span>2 Min Read</span>
+                                    <span><span class="fa fa-comment"></span> 1</span>
+                                    <span><span class="fa fa-heart"></span> 13368</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="font-size: 22.5px">
+                            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia,
+                            there live the blind texts. Separated they live in Bookmarksgrove right…
+                        </div>
+                    </div>
+                    <div class="lower-info">
+                        <div>
+                            <span class="tags">#Music</span>
+                            <span class="tags">#Technology</span>
+                            <span class="tags">#Travel</span>
+                        </div>
+                        <div class="user">
+                            <div class="user-image"></div>
+                            <span>Johnathan Doe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="sidebar">
+                <h2>Recent posts</h2>
+                <div id="sidebar-post">
+                    <div id="sidebar-image"></div>
+                    <div class="sidebar-info">
+                        <h4>Far far away, behind the word mountains</h4>
+                        <p>August 15, 2019</p>
+                    </div>
+                </div>
+        </section>
+    </div>
+</body>
+
+</html>
